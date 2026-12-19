@@ -1,0 +1,6 @@
+﻿.venv/
+__pycache__/
+*.db
+pip-audit-results.json
+*.html
+.env

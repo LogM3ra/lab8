@@ -1,0 +1,8 @@
+.venv/
+.git/
+__pycache__/
+*.db
+pip-audit-results.json
+*.html
+.env
+.gitleaks.toml
